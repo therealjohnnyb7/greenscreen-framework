@@ -1,0 +1,14 @@
+[Unit]
+Description=Green Screen render node
+After=network-online.target
+
+[Service]
+EnvironmentFile=%h/.config/greenscreen/worker.env
+Environment=PYTHONUNBUFFERED=1
+ExecStart=%h/greenscreen-framework/render/run.sh
+Restart=always
+RestartSec=10
+Nice=5
+
+[Install]
+WantedBy=default.target

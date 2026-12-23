@@ -1,0 +1,128 @@
+.variations.dialog {
+  width: min(780px, calc(100vw - 24px));
+}
+.variations .dhead > .ico {
+  color: var(--accent);
+}
+.variations .dbody {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  flex: auto;
+  align-content: start;
+}
+.variations label {
+  display: grid;
+  gap: 5px;
+  font-size: 13px;
+  font-weight: 550;
+  min-width: 0;
+}
+.variations select,
+.variations input[type="number"] {
+  min-width: 0;
+  max-width: 100%;
+  padding: 8px 10px;
+  font-size: 14px;
+  border: 1px solid var(--line2);
+  border-radius: 9px;
+  background: var(--raise);
+  color: var(--ink);
+}
+.variations input[type="number"] {
+  width: 110px;
+}
+.variations .var-row,
+.var-choices {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 9px;
+}
+.variations .grow {
+  min-width: 0;
+}
+.variations .var-row label.grow {
+  min-width: min(180px, 100%);
+}
+.variations p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+.variations summary {
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 550;
+}
+.variations [role="alert"] {
+  font-size: 14px;
+  color: var(--down);
+}
+.var-review {
+  display: grid;
+  gap: 12px;
+}
+.variations .btn[aria-pressed="true"] {
+  color: var(--accent);
+  border-color: var(--accent);
+  background: var(--sel);
+}
+.var-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 12px;
+  background: var(--bg);
+  border-radius: 12px;
+}
+.var-pair > div {
+  display: grid;
+  justify-items: center;
+  gap: 7px;
+  font-size: 13px;
+  align-content: start;
+}
+.var-pair canvas,
+.var-pair video {
+  display: block;
+  max-width: 100%;
+  max-height: 40vh;
+  border-radius: 8px;
+  background: black;
+}
+.var-saved {
+  margin: 9px 0;
+  padding: 8px 0;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+}
+.var-saved a {
+  color: var(--accent);
+  overflow-wrap: anywhere;
+}
+.variations small {
+  color: var(--muted);
+}
+.variations input[type="range"] {
+  accent-color: var(--accent);
+}
+.var-brief textarea {
+  resize: vertical;
+  font-weight: 400;
+}
+.var-brief small {
+  font-size: 12px;
+  font-weight: 400;
+}
+.var-intent {
+  display: grid;
+  gap: 4px;
+  background: var(--raise);
+  padding: 12px 14px;
+  border-left: 3px solid var(--accent);
+  border-radius: 4px 10px 10px 4px;
+}
+.var-review p b {
+  color: var(--ink2);
+  margin-right: 6px;
+}

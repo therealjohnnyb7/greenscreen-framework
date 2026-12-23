@@ -1,0 +1,71 @@
+.retake {
+  width: min(550px, 94vw);
+  max-height: 90dvh;
+  padding: 22px;
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: 0 24px 80px #0003;
+  font-size: 15px;
+}
+.retake::backdrop {
+  background: #1117;
+}
+.retake h2 {
+  margin: 0;
+  font-size: 20px;
+}
+.retake p,
+.retake small {
+  color: var(--muted);
+}
+.retake fieldset {
+  display: grid;
+  border: none;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+  gap: 12px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.retake label {
+  display: grid;
+  gap: 5px;
+  font-weight: 550;
+  min-width: 0;
+}
+.retake :is(textarea, input, select) {
+  width: 100%;
+  min-width: 0;
+  font-weight: 400;
+  border: 1px solid var(--line2);
+  border-radius: 8px;
+  padding: 9px;
+  background: var(--raise);
+}
+.retake textarea {
+  resize: vertical;
+}
+.take-options {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 100px;
+  gap: 12px;
+}
+.retake summary {
+  cursor: pointer;
+  font-size: 14px;
+  color: var(--accent);
+}
+.retake pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font: inherit;
+}
+.retake .btnrow {
+  justify-content: flex-end;
+  margin-top: 18px;
+}
+.retake [role="alert"] {
+  color: var(--down);
+}

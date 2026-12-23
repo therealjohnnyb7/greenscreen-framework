@@ -1,0 +1,128 @@
+.hk {
+  font-size: 14px;
+}
+.hk fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+.hk h2 {
+  margin: 8px 0 16px;
+}
+.hk-row,
+.hk label.hk-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.hk-stack,
+.hk label,
+.hk-preview {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+.hk label,
+.hk small,
+.hk-preview {
+  font-size: 13px;
+  color: var(--muted);
+  gap: 4px;
+}
+.hk label b {
+  color: var(--ink);
+  font-size: 15px;
+}
+.hk input:not([type="checkbox"], [type="range"]),
+.hk select {
+  max-width: 100%;
+  min-width: 0;
+  padding: 7px 9px;
+  border: 1px solid var(--line2);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--ink);
+}
+.hk input[type="number"] {
+  width: 75px;
+}
+.hk input[type="checkbox"],
+.hk input[type="range"] {
+  accent-color: var(--accent);
+}
+.hk-columns,
+.hk-design,
+.hk-grid {
+  display: grid;
+  align-items: start;
+  gap: 18px;
+  grid-template-columns: minmax(265px, 2fr) minmax(0, 3fr);
+}
+.hk-design {
+  grid-template-columns: minmax(100px, 28%) minmax(0, 1fr);
+  margin-top: 12px;
+}
+.hk-grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(275px, 100%), 1fr));
+  margin-top: 16px;
+}
+.hk-card,
+.hk-bar {
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.hk-picked {
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--line));
+}
+.hk-bar {
+  position: sticky;
+  bottom: 8px;
+  margin-top: 18px;
+  box-shadow: 0 6px 25px #0001;
+  z-index: 2;
+}
+.hk-empty {
+  text-align: center;
+  color: var(--muted);
+  padding: 56px 24px;
+  border-style: dashed;
+}
+.hk-preview {
+  position: sticky;
+  top: 10px;
+  text-align: center;
+}
+.hk-preview canvas {
+  width: 100%;
+  border-radius: 8px;
+}
+.hk summary {
+  cursor: pointer;
+  color: var(--accent);
+  font-weight: 500;
+}
+.hk details label.hk-check {
+  margin: 6px 0;
+}
+@media (max-width: 1050px) {
+  .hk-columns {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 560px) {
+  .hk-design {
+    grid-template-columns: 1fr;
+  }
+  .hk-preview {
+    position: static;
+    width: 140px;
+    margin: auto;
+  }
+}

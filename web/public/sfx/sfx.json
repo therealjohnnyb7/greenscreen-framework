@@ -1,0 +1,39 @@
+{
+  "about": "Synthetic effects generated locally at 48 kHz. Anchor is the event time in seconds.",
+  "sounds": {
+    "woosh": { "file": "woosh.wav", "anchor": 0.18 },
+    "whoosh": { "file": "whoosh.wav", "anchor": 0.03 },
+    "swipe": { "file": "swipe.wav", "anchor": 0.1 },
+    "cinematic-woosh": { "file": "cinematic-woosh.wav", "anchor": 0.52 },
+    "whoosh-big": { "file": "whoosh_big.wav", "anchor": 0.27 },
+    "old-flash": { "file": "old-flash.wav", "anchor": 0.03 },
+    "shutter": { "file": "shutter.wav", "anchor": 0.0 },
+    "camera-click": { "file": "camera-click.wav", "anchor": 0.06 },
+    "glitch": { "file": "glitch.wav", "anchor": 0.0 },
+    "digital-text": { "file": "digital-text.wav", "anchor": 0.04 },
+    "bass": { "file": "bass.wav", "anchor": 0.05 },
+    "boom": { "file": "boom.wav", "anchor": 0.0 },
+    "stamp": { "file": "stamp.wav", "anchor": 0.0 },
+    "pop": { "file": "pop.wav", "anchor": 0.0 },
+    "click": { "file": "click.wav", "anchor": 0.03 },
+    "toggle": { "file": "toggle.wav", "anchor": 0.1 },
+    "ding": { "file": "ding.wav", "anchor": 0.0 },
+    "sparkle": { "file": "sparkle.wav", "anchor": 0.0 },
+    "shine": { "file": "shine.wav", "anchor": 0.18 },
+    "riser": { "file": "riser.wav", "anchor": 1.85, "end": 1.9 },
+    "riser-11": { "file": "riser-11.wav", "anchor": 1.25, "end": 1.3 }
+  },
+  "pools": {
+    "cut": ["woosh", "whoosh", "swipe"],
+    "whip": ["cinematic-woosh", "whoosh-big"],
+    "flash": ["old-flash", "shutter", "camera-click"],
+    "glitch": ["glitch", "digital-text"],
+    "zoom": ["bass", "whoosh-big"],
+    "shake": ["boom", "bass"],
+    "blur": ["whoosh", "swipe"],
+    "pop": ["pop", "click", "toggle", "ding", "sparkle", "shine"],
+    "riser": ["riser", "riser-11"],
+    "hit": ["boom", "bass", "stamp"]
+  },
+  "gain": { "cut": 1.0, "whip": 0.9, "flash": 0.8, "glitch": 0.7, "zoom": 0.9, "shake": 0.9, "blur": 1.0, "pop": 0.6, "riser": 0.8, "hit": 0.9 }
+}

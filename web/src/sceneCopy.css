@@ -1,0 +1,120 @@
+.scene-copy {
+  padding: 20px;
+  width: min(580px, 94vw);
+  max-height: 92dvh;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 24px 80px #0003;
+  font-size: 15px;
+}
+.scene-copy[open] {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.scene-copy::backdrop {
+  background: #1117;
+}
+.scene-copy header,
+.scene-copy .sc-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.scene-copy h2 {
+  font-size: 18px;
+  margin: 0;
+}
+.scene-copy input[type="search"],
+.scene-copy select {
+  padding: 9px 12px;
+  color: inherit;
+  border: 1px solid var(--line2);
+  border-radius: 8px;
+  background: var(--raise);
+  min-width: 0;
+}
+.scene-copy small {
+  display: block;
+  color: var(--muted);
+  font-size: 13px;
+}
+.scene-copy span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  flex: 1;
+}
+.scene-copy .sc-list {
+  max-height: 55dvh;
+  min-height: 110px;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.sc-list button,
+.sc-list label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  width: 100%;
+  text-align: left;
+  border: none;
+  background: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.sc-list button:hover,
+.sc-list label:hover {
+  background: var(--hover);
+}
+.sc-list label.is-selected {
+  background: var(--sel);
+}
+.sc-list label:has(input:disabled) {
+  opacity: 0.6;
+  cursor: default;
+}
+.sc-list input {
+  accent-color: var(--accent);
+  width: 18px;
+  height: 18px;
+  flex: none;
+}
+.sc-list canvas,
+.sc-list img,
+.sc-list .ico {
+  width: 42px;
+  height: 66px;
+  object-fit: contain;
+  border-radius: 5px;
+  background: var(--raise);
+  flex: none;
+}
+.sc-list .ico {
+  padding: 9px;
+}
+.sc-list span small {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.scene-copy [role="alert"] {
+  color: var(--down);
+  margin: 0;
+}
+@media (max-height: 550px) {
+  .scene-copy[open] {
+    display: block;
+  }
+  .scene-copy[open] > * {
+    margin-bottom: 10px;
+  }
+  .scene-copy .sc-list {
+    max-height: 40dvh;
+  }
+}

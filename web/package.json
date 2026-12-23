@@ -1,0 +1,28 @@
+{
+  "name": "greenscreen",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --local --ip 127.0.0.1 --port 8787",
+    "check": "tsc --noEmit && tsc -p tsconfig.worker.json",
+    "build": "tsc --noEmit && tsc -p tsconfig.worker.json && vite build",
+    "test": "node --experimental-strip-types --test test/*.test.ts",
+    "deploy": "npm run build && wrangler deploy",
+    "setup": "node tools/setup.mjs && npm run build && wrangler d1 execute DB --local --file=schema.sql",
+    "prebuild": "node tools/sounds.mjs",
+    "smoke": "node tools/smoke.mjs"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20261203.1",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "@vitejs/plugin-react": "4.3.4",
+    "typescript": "5.6.3",
+    "vite": "5.4.11",
+    "wrangler": "4.157.0"
+  }
+}

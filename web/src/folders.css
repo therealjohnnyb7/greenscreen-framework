@@ -1,0 +1,93 @@
+.folder-trail {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: var(--muted);
+}
+.folder-trail button {
+  border: none;
+  background: none;
+  padding: 4px 6px;
+  border-radius: 6px;
+  overflow-wrap: anywhere;
+}
+.folder-trail button:hover {
+  color: var(--ink);
+  background: var(--hover);
+}
+.folder-trail span {
+  color: var(--faint);
+}
+.folder-dialog {
+  padding: 0;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  width: min(480px, 94vw);
+  border-radius: 16px;
+  box-shadow: 0 24px 80px #0003;
+}
+.folder-dialog::backdrop {
+  background: #1116;
+}
+.folder-dialog form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+  padding: 22px;
+  overflow-wrap: anywhere;
+}
+.folder-dialog h2 {
+  font-size: 19px;
+  margin: 0;
+}
+.folder-dialog input:not([type="checkbox"]) {
+  padding: 10px 12px;
+  border: 1px solid var(--line2);
+  border-radius: 8px;
+  background: var(--raise);
+  min-width: 0;
+}
+.folder-options {
+  max-height: 40dvh;
+  overflow: auto;
+}
+.folder-options button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  text-align: left;
+  background: none;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+}
+.folder-options span {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+.folder-options small {
+  color: var(--muted);
+}
+.folder-options button:hover {
+  background: var(--hover);
+}
+.folder-options button[aria-pressed="true"] {
+  background: var(--sel);
+  color: var(--accent);
+}
+.folder-dialog .btnrow {
+  justify-content: flex-end;
+}
+.folder-dialog label,
+.folder-dialog .muted {
+  font-size: 14px;
+}
+.fhead .fname {
+  overflow-wrap: anywhere;
+}

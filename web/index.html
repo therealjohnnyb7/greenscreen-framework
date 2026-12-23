@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1a1b1e" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f5f5f3" media="(prefers-color-scheme: light)">
+<title>Green Screen</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2300b140'/%3E%3Ccircle cx='38' cy='26' r='8' fill='%23fff'/%3E%3Cpath d='M22 56c0-10 7-17 16-17s16 7 16 17' fill='%23fff'/%3E%3C/svg%3E">
+<script>
+addEventListener("error", function (e) {
+  var t = e.target; if (!t || (t.tagName !== "LINK" && t.tagName !== "SCRIPT")) return;
+  var src = t.href || t.src || ""; if (src.indexOf(location.origin + "/assets/") !== 0) return;
+  try { var last = +sessionStorage.getItem("gs-heal") || 0; if (Date.now() - last < 20000) return; sessionStorage.setItem("gs-heal", String(Date.now())); } catch (x) {}
+  setTimeout(function () { location.reload(); }, 1500);
+}, true);
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module" src="/src/main.tsx"></script>
+</body>
+</html>
